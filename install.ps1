@@ -219,13 +219,13 @@ if (-not $NoFont) {
         Add-Type -AssemblyName System.Drawing -EA SilentlyContinue
         $fontCollection = [System.Drawing.Text.InstalledFontCollection]::new()
         foreach ($f in $fontCollection.Families) {
-            if ($f.Name -like "*JetBrainsMono*") { $fontInstalled = $true; break }
+            if ($f.Name -like "*JetBrainsMono NFM*" -or $f.Name -like "*JetBrainsMono Nerd Font Mono*") { $fontInstalled = $true; break }
         }
     } catch {}
     if ($fontInstalled) {
-        Write-OK "JetBrainsMono Nerd Font installed"
+        Write-OK "JetBrainsMono Nerd Font Mono installed"
     } else {
-        Write-Warn "JetBrainsMono Nerd Font not installed"
+        Write-Warn "JetBrainsMono Nerd Font Mono not installed"
         Write-Info "Download: https://github.com/ryanoasis/nerd-fonts/releases"
         Write-Info "Search JetBrainsMono.zip, extract, right-click .ttf -> Install for all users"
         Write-Info "(Close WezTerm before installing the font)"

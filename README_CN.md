@@ -13,7 +13,7 @@
 
 - 🚀 **一键安装** — 单条命令完成全部配置
 - 🎨 **Catppuccin Mocha** — WezTerm、Starship 全局统一主题
-- 🔤 **Nerd Font** — JetBrainsMono Nerd Font 开箱即用
+- 🔤 **Nerd Font** — JetBrainsMono Nerd Font Mono 开箱即用
 - 🐚 **Nushell** — 现代化结构化 Shell，内置 `cc` 别名直达 Claude Code
 - 🧩 **Claude Code 启动命令** — `claude-env` 可通过任意本机 env 脚本临时切换 API/模型，同时保留全局默认配置
 - 📁 **Yazi** — 终端文件管理器，无缝集成
@@ -29,7 +29,7 @@
 | [Yazi](https://yazi-rs.github.io/) | 终端文件管理器 |
 | [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | AI 编程助手 CLI |
 | [Git for Windows](https://git-scm.com/) | 版本控制（Windows 需要 `usr/bin` 中的 `file.exe`） |
-| [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads) | 图标和符号支持 |
+| [JetBrainsMono Nerd Font Mono](https://www.nerdfonts.com/font-downloads) | 图标和符号支持 |
 
 ## 🚀 安装
 
@@ -49,7 +49,7 @@ cd ccNovaTerm
 ./install.sh
 ```
 
-macOS 脚本会自动安装核心终端环境并部署配置，包括 Homebrew、WezTerm、JetBrainsMono Nerd Font、Nushell、Starship、Yazi、Node.js 和 Claude Code。Nushell、Yazi 和 Node.js 会从官方上游 release 安装，Starship 会通过官方预编译安装脚本安装；这些工具都放到 `~/.local/bin`，不再走 Homebrew，从而避开旧系统（例如 macOS 12 Monterey）上的 LLVM/Rust 重型构建。不要使用 `sudo` 运行安装脚本；它会把用户配置安装到 root 环境。若 shell 提示没有执行权限，先运行 `chmod +x install.sh`。
+macOS 脚本会自动安装核心终端环境并部署配置，包括 Homebrew、WezTerm、JetBrainsMono Nerd Font Mono、Nushell、Starship、Yazi、Node.js 和 Claude Code。Nushell、Yazi 和 Node.js 会从官方上游 release 安装，Starship 会通过官方预编译安装脚本安装；这些工具都放到 `~/.local/bin`，不再走 Homebrew，从而避开旧系统（例如 macOS 12 Monterey）上的 LLVM/Rust 重型构建。不要使用 `sudo` 运行安装脚本；它会把用户配置安装到 root 环境。若 shell 提示没有执行权限，先运行 `chmod +x install.sh`。
 
 高级用法：
 

@@ -13,7 +13,7 @@ An automated setup that bundles [WezTerm](https://wezfurlong.org/wezterm/) + [Nu
 
 - 🚀 **One-command setup** — Single command, full configuration
 - 🎨 **Catppuccin Mocha** — Unified theme across WezTerm and Starship
-- 🔤 **Nerd Font** — JetBrainsMono Nerd Font, ready to use
+- 🔤 **Nerd Font** — JetBrainsMono Nerd Font Mono, ready to use
 - 🐚 **Nushell** — Modern structured shell, with `cc` alias for instant Claude Code access
 - 🧩 **Claude Code launchers** — `claude-env` can temporarily switch API/model with any local env script while keeping global defaults intact
 - 📁 **Yazi** — Terminal file manager, seamlessly integrated
@@ -29,7 +29,7 @@ An automated setup that bundles [WezTerm](https://wezfurlong.org/wezterm/) + [Nu
 | [Yazi](https://yazi-rs.github.io/) | Terminal file manager |
 | [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | AI coding assistant CLI |
 | [Git for Windows](https://git-scm.com/) | Version control (Windows needs `file.exe` from `usr/bin`) |
-| [JetBrainsMono Nerd Font](https://www.nerdfonts.com/font-downloads) | Icon and symbol support |
+| [JetBrainsMono Nerd Font Mono](https://www.nerdfonts.com/font-downloads) | Icon and symbol support |
 
 ## 🚀 Install
 
@@ -49,7 +49,7 @@ cd ccNovaTerm
 ./install.sh
 ```
 
-The macOS installer automatically installs the core terminal stack and deploys configs, including Homebrew, WezTerm, JetBrainsMono Nerd Font, Nushell, Starship, Yazi, Node.js, and Claude Code. Nushell, Yazi, and Node.js are installed from official upstream release archives, and Starship is installed with the official prebuilt installer; these tools go into `~/.local/bin` instead of Homebrew, which avoids heavy LLVM/Rust builds on older systems such as macOS 12 Monterey. Do not run the installer with `sudo`; it installs user config files and should target your own home directory. If the shell reports a permission error, run `chmod +x install.sh` first.
+The macOS installer automatically installs the core terminal stack and deploys configs, including Homebrew, WezTerm, JetBrainsMono Nerd Font Mono, Nushell, Starship, Yazi, Node.js, and Claude Code. Nushell, Yazi, and Node.js are installed from official upstream release archives, and Starship is installed with the official prebuilt installer; these tools go into `~/.local/bin` instead of Homebrew, which avoids heavy LLVM/Rust builds on older systems such as macOS 12 Monterey. Do not run the installer with `sudo`; it installs user config files and should target your own home directory. If the shell reports a permission error, run `chmod +x install.sh` first.
 
 Advanced options:
 

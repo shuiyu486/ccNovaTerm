@@ -235,7 +235,7 @@ TestCase "Config files have valid syntax" {
         # WezTerm: should be valid Lua (at least check key patterns)
         $w = Get-Content (Join-Path $fakeHome ".wezterm.lua") -Raw -Encoding UTF8
         if ($w -notmatch "return config") { throw "wezterm.lua missing 'return config'" }
-        if ($w -notmatch "JetBrainsMono") { throw "wezterm.lua missing font config" }
+        if ($w -notmatch "JetBrainsMono Nerd Font Mono") { throw "wezterm.lua missing Mono font config" }
 
         # Starship: TOML format check
         $s = Get-Content (Join-Path $fakeHome ".config\starship.toml") -Raw -Encoding UTF8
@@ -254,7 +254,7 @@ TestCase "Config files have valid syntax" {
         if ($c -notmatch "CLAUDE_CODE_DISABLE_THINKING") { throw "config.nu missing thinking compatibility flag" }
         if ($c -notmatch "CLAUDE_CODE_ALWAYS_ENABLE_EFFORT") { throw "config.nu missing effort compatibility flag" }
         if ($c -notmatch "reject NO_PROXY") { throw "config.nu missing NO_PROXY exclusion" }
-        if ($c -notmatch "claude-env 使用环境脚本") { throw "config.nu missing env script path output" }
+        if ($c -notmatch "print \$'claude-env" -or $c -notmatch "launcher_env_script") { throw "config.nu missing env script path output" }
         if ($c -match "claude-dpv4") { throw "config.nu should not include legacy claude-dpv4 support" }
         if ($c -match "CLAUDE_DPV4_ENV_SCRIPT") { throw "config.nu should not include legacy CLAUDE_DPV4_ENV_SCRIPT support" }
         if ($c -match "CC_DPV4_QUIET") { throw "config.nu should not include legacy CC_DPV4_QUIET support" }

@@ -207,9 +207,9 @@ check_node() {
 }
 
 font_installed() {
-  [ -f "$HOME_DIR/Library/Fonts/JetBrainsMonoNerdFont-Regular.ttf" ] || \
+  [ -f "$HOME_DIR/Library/Fonts/JetBrainsMonoNerdFontMono-Regular.ttf" ] || \
     [ -f "$HOME_DIR/Library/Fonts/JetBrains Mono Nerd Font Complete.ttf" ] || \
-    [ -f "/Library/Fonts/JetBrainsMonoNerdFont-Regular.ttf" ]
+    [ -f "/Library/Fonts/JetBrainsMonoNerdFontMono-Regular.ttf" ]
 }
 
 detect_font_status() {
@@ -220,10 +220,10 @@ detect_font_status() {
 
   step "${1:-Checking Nerd Font}"
   if font_installed; then
-    ok "JetBrainsMono Nerd Font installed"
+    ok "JetBrainsMono Nerd Font Mono installed"
   else
     FONT_MISSING=true
-    warn "JetBrainsMono Nerd Font not installed"
+    warn "JetBrainsMono Nerd Font Mono not installed"
     info "Install via brew: brew install --cask font-jetbrains-mono-nerd-font"
     info "Or download from: https://www.nerdfonts.com/font-downloads"
   fi

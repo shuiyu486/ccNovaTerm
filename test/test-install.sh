@@ -239,7 +239,7 @@ test_success_summary_has_only_required_next_step() {
   for cmd in wezterm nu starship yazi ya node npm claude; do
     make_fake_cmd "$fake_bin" "$cmd"
   done
-  touch "$home_dir/Library/Fonts/JetBrainsMonoNerdFont-Regular.ttf"
+  touch "$home_dir/Library/Fonts/JetBrainsMonoNerdFontMono-Regular.ttf"
 
   local output
   output=$(run_installer "$home_dir" "$fake_bin" --force)
@@ -304,7 +304,7 @@ test_yazi_plugin_failure_reports_automatic_attempt() {
     make_fake_cmd "$fake_bin" "$cmd"
   done
   make_failing_local_ya "$home_dir"
-  touch "$home_dir/Library/Fonts/JetBrainsMonoNerdFont-Regular.ttf"
+  touch "$home_dir/Library/Fonts/JetBrainsMonoNerdFontMono-Regular.ttf"
 
   local output
   output=$(run_installer "$home_dir" "$fake_bin" --force)
@@ -324,7 +324,7 @@ test_yazi_plugin_install_discards_local_package_changes() {
     make_fake_cmd "$fake_bin" "$cmd"
   done
   make_recording_local_ya "$home_dir"
-  touch "$home_dir/Library/Fonts/JetBrainsMonoNerdFont-Regular.ttf"
+  touch "$home_dir/Library/Fonts/JetBrainsMonoNerdFontMono-Regular.ttf"
 
   local output
   output=$(run_installer "$home_dir" "$fake_bin" --force)
