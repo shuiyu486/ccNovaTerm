@@ -7,6 +7,7 @@
 - `default_prog` 使用 `__NU_PATH__` 占位符，安装器会替换为检测到的 Nushell 绝对路径
 - **修改 default_prog**：保持 `__NU_PATH__` 语义；如果改变结构，必须同步更新 Windows/macOS 安装脚本和测试
 - 其他项（font、color_scheme、keys、hyperlink_rules、mouse_bindings）自由修改
+- **软件渲染开关**：模板只在 Windows 且 WezTerm 安装目录根存在 `opengl32.dll`（从同目录 `mesa\opengl32.dll` 复制）时设置 `front_end = 'Software'`。不要改成无条件设置：没有这份文件时 Software 实际仍走独显，macOS 也不适用
 
 ## env.nu → `~/AppData/Roaming/nushell/env.nu` 或 `~/Library/Application Support/nushell/env.nu`
 
